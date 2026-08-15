@@ -1,0 +1,6 @@
+# GHDL build/simulation artifacts
+*.o
+*.cf
+work-obj*.cf
+*.vcd
+tb_substring_matcher
